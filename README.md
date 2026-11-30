@@ -1,6 +1,6 @@
 # Build and test a multi-tier application with GitHub Copilot
 
-_Use GitHub Copilot agent mode to implement, test, and review a React + Express + MongoDB application from executable contracts._
+_Use GitHub Copilot agent mode to implement, test, and review a React + Express + MongoDB application from executable contracts._ 
 
 <img src=".github/images/octofit-tracker.png" alt="GitHub Skills banner for Mergington High School: Build and test a multi-tier application with GitHub Copilot" width="720"/>
 
